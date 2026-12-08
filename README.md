@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Stephen Adu-Boahen 👋
 
-<!--
-**Stevemerdix/Stevemerdix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Analyst with a medical background (MBBS), building Azure and SQL skills for **healthcare data and analytics** roles. Based in New Jersey.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Working through the Azure Data Fundamentals (DP-900) with hands-on labs: [azure-dp900-labs](https://github.com/Stevemerdix/azure-dp900-labs)
+- Next: Power BI (PL-300), then healthcare data standards (FHIR / HL7)
+- Building a healthcare analytics project using synthetic patient data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+**Data:** SQL · Azure SQL Database · Power BI (in progress)
+**Cloud and security:** Microsoft Azure · Security+
+**Business:** Business analysis · Agile (CSM) · Salesforce Admin
+
+## Certifications
+CSM · CompTIA Security+ · Microsoft AZ-900 · Salesforce Administrator
+
+## Background
+Medical degree (MBBS) plus business analysis experience in tech, aiming to turn clinical understanding into useful data insights.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/stephen-adu-boahen-360a3326a)
